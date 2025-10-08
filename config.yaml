@@ -1,0 +1,155 @@
+# AI Providers and Models Configuration
+
+providers:
+  openai:
+    name: "OpenAI"
+    enabled: true
+    models:
+      - id: "gpt-5"
+        name: "GPT-5"
+        description: "Latest GPT-5 model with advanced capabilities"
+        supports_vision: true
+        pricing:
+          input_cost_per_1m: 1.25  # USD per 1M input tokens
+          cached_input_cost_per_1m: 0.125  # USD per 1M cached input tokens
+          output_cost_per_1m: 10.00  # USD per 1M output tokens
+      - id: "gpt-5-mini"
+        name: "GPT-5 Mini"
+        description: "Efficient GPT-5 mini model"
+        supports_vision: true
+        pricing:
+          input_cost_per_1m: 0.25  # USD per 1M input tokens
+          cached_input_cost_per_1m: 0.025  # USD per 1M cached input tokens
+          output_cost_per_1m: 2.00  # USD per 1M output tokens
+      - id: "gpt-5-nano"
+        name: "GPT-5 Nano"
+        description: "Ultra-efficient GPT-5 nano model"
+        supports_vision: true
+        pricing:
+          input_cost_per_1m: 0.05  # USD per 1M input tokens
+          cached_input_cost_per_1m: 0.005  # USD per 1M cached input tokens
+          output_cost_per_1m: 0.40  # USD per 1M output tokens
+      - id: "gpt-4o"
+        name: "GPT-4o"
+        description: "Most advanced GPT-4 model with vision support"
+        supports_vision: true
+        pricing:
+          input_cost_per_1m: 2.50  # USD per 1M input tokens
+          cached_input_cost_per_1m: 1.25  # USD per 1M cached input tokens
+          output_cost_per_1m: 10.00  # USD per 1M output tokens
+      - id: "gpt-4o-mini"
+        name: "GPT-4o Mini"
+        description: "Smaller, faster, and cheaper GPT-4o model"
+        supports_vision: true
+        pricing:
+          input_cost_per_1m: 0.15  # USD per 1M input tokens
+          cached_input_cost_per_1m: 0.075  # USD per 1M cached input tokens
+          output_cost_per_1m: 0.60  # USD per 1M output tokens
+
+
+  google:
+    name: "Google AI"
+    enabled: true
+    models:
+      - id: "gemini-2.5-flash"
+        name: "Gemini 2.5 Flash"
+        description: "Latest Gemini 2.5 Flash with thinking mode"
+        supports_vision: true
+        pricing:
+          input_cost_per_1m: 0.30  # USD per 1M input tokens (text/image/video)
+          input_audio_cost_per_1m: 1.00  # USD per 1M audio input tokens
+          output_cost_per_1m: 2.50  # USD per 1M output tokens (includes thinking)
+      - id: "gemini-2.5-flash-preview-09-2025"
+        name: "Gemini 2.5 Flash Preview"
+        description: "Preview version of Gemini 2.5 Flash"
+        supports_vision: true
+        pricing:
+          input_cost_per_1m: 0.30  # USD per 1M input tokens (text/image/video)
+          input_audio_cost_per_1m: 1.00  # USD per 1M audio input tokens
+          output_cost_per_1m: 2.50  # USD per 1M output tokens (includes thinking)
+      - id: "gemini-2.5-flash-lite"
+        name: "Gemini 2.5 Flash Lite"
+        description: "Efficient Gemini 2.5 Flash Lite with thinking mode"
+        supports_vision: true
+        pricing:
+          input_cost_per_1m: 0.10  # USD per 1M input tokens (text/image/video)
+          input_audio_cost_per_1m: 0.30  # USD per 1M audio input tokens
+          output_cost_per_1m: 0.40  # USD per 1M output tokens (includes thinking)
+      - id: "gemini-2.5-flash-lite-preview-09-2025"
+        name: "Gemini 2.5 Flash Lite Preview"
+        description: "Preview version of Gemini 2.5 Flash Lite"
+        supports_vision: true
+        pricing:
+          input_cost_per_1m: 0.10  # USD per 1M input tokens (text/image/video)
+          input_audio_cost_per_1m: 0.30  # USD per 1M audio input tokens
+          output_cost_per_1m: 0.40  # USD per 1M output tokens (includes thinking)
+      - id: "gemini-2.0-flash"
+        name: "Gemini 2.0 Flash"
+        description: "Gemini 2.0 Flash with multimodal support"
+        supports_vision: true
+        pricing:
+          input_cost_per_1m: 0.10  # USD per 1M input tokens (text/image/video)
+          input_audio_cost_per_1m: 0.70  # USD per 1M audio input tokens
+          output_cost_per_1m: 0.40  # USD per 1M output tokens
+      - id: "gemini-2.0-flash-lite"
+        name: "Gemini 2.0 Flash Lite"
+        description: "Efficient Gemini 2.0 Flash Lite model"
+        supports_vision: true
+        pricing:
+          input_cost_per_1m: 0.075  # USD per 1M input tokens
+          output_cost_per_1m: 0.30  # USD per 1M output tokens
+      - id: "gemini-1.5-pro"
+        name: "Gemini 1.5 Pro"
+        description: "Most capable Gemini 1.5 model with multimodal support"
+        supports_vision: true
+        pricing:
+          input_cost_per_1m: 1.25  # USD per 1M input tokens
+          output_cost_per_1m: 5.00  # USD per 1M output tokens
+      - id: "gemini-1.5-flash"
+        name: "Gemini 1.5 Flash"
+        description: "Fast and efficient Gemini 1.5 model"
+        supports_vision: true
+        pricing:
+          input_cost_per_1m: 0.075  # USD per 1M input tokens
+          output_cost_per_1m: 0.30  # USD per 1M output tokens
+      - id: "gemini-pro"
+        name: "Gemini Pro"
+        description: "Previous generation Gemini model"
+        supports_vision: false
+        pricing:
+          input_cost_per_1m: 0.50  # USD per 1M input tokens
+          output_cost_per_1m: 1.50  # USD per 1M output tokens
+
+  deepseek:
+    name: "DeepSeek"
+    enabled: true
+    models:
+      - id: "deepseek-v3.2-exp"
+        name: "DeepSeek V3.2 Exp"
+        description: "DeepSeek V3.2 with thinking mode and caching"
+        supports_vision: false
+        pricing:
+          input_cost_per_1m: 0.28  # USD per 1M input tokens (cache miss)
+          cached_input_cost_per_1m: 0.028  # USD per 1M cached input tokens (cache hit)
+          output_cost_per_1m: 0.42  # USD per 1M output tokens
+      - id: "deepseek-chat"
+        name: "DeepSeek Chat"
+        description: "General purpose chat model"
+        supports_vision: false
+        pricing:
+          input_cost_per_1m: 0.14  # USD per 1M input tokens
+          output_cost_per_1m: 0.28  # USD per 1M output tokens
+      - id: "deepseek-coder"
+        name: "DeepSeek Coder"
+        description: "Specialized for code understanding"
+        supports_vision: false
+        pricing:
+          input_cost_per_1m: 0.14  # USD per 1M input tokens
+          output_cost_per_1m: 0.28  # USD per 1M output tokens
+
+# Application settings
+app:
+  title: "CV AI Analyzer"
+  max_file_size_mb: 10
+  supported_formats:
+    - "pdf"

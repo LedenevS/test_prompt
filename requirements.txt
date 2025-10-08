@@ -1,0 +1,10 @@
+# CV AI Analyzer Dependencies
+# Generated from pyproject.toml for pip compatibility
+
+streamlit>=1.28.0
+python-dotenv>=1.0.0
+pyyaml>=6.0.1
+openai>=1.12.0
+google-generativeai>=0.3.0
+PyPDF2>=3.0.0
+pillow>=10.0.0
